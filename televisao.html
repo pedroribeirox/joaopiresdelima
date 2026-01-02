@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Televisão - João Pires de Lima">
+    <title>Televisão | João Pires de Lima</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="premium-styles.css">
+</head>
+<body>
+    <!-- Cursor Personalizado -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!--Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">JPL</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-initials">JPL</span>
+                <span class="logo-full">João Pires de Lima</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="publicidade.html">Publicidade</a></li>
+                <li><a href="televisao.html" class="active">Televisão</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="medico.html">Médico</a></li>
+                <li><a href="fotografia.html">Fotografia</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contacto.html" class="nav-contact">Contacto</a></li>
+            </ul>
+
+            <button class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="header-content">
+            <span class="header-category">Portfolio</span>
+            <h1 class="header-title">Televisão</h1>
+            <p class="header-subtitle">Reportagens, documentários e conteúdo televisivo de qualidade broadcast</p>
+        </div>
+        <div class="header-stats">
+            <div class="stat-item">
+                <span class="stat-value">100+</span>
+                <span class="stat-label">Episódios</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value">25+</span>
+                <span class="stat-label">Programas</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value">8+</span>
+                <span class="stat-label">Canais TV</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="section-intro centered">
+            <span class="section-number">01</span>
+            <h2 class="section-title">Projetos de Televisão</h2>
+            <p class="section-desc">Conteúdo televisivo com qualidade broadcast para os principais canais portugueses</p>
+        </div>
+
+        <div class="gallery-masonry">
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1522152302542-71a8e5172aa1?w=800&q=90" alt="Reportagem 1">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Grande Reportagem SIC</h3>
+                    <p class="gallery-meta">Documentário • 45min • 2024</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=800&q=90" alt="Reportagem 2">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Telejornal RTP</h3>
+                    <p class="gallery-meta">Reportagem • 8min • 2024</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=90" alt="Reportagem 3">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Magazine TVI</h3>
+                    <p class="gallery-meta">Entrevista • 15min • 2024</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1505330622279-bf7d7fc918f4?w=800&q=90" alt="Reportagem 4">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Série Documental</h3>
+                    <p class="gallery-meta">Episódio 1 • 30min • 2024</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=800&q=90" alt="Reportagem 5">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Reportagem Especial</h3>
+                    <p class="gallery-meta">Especial • 25min • 2023</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800&q=90" alt="Reportagem 6">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Prós e Contras</h3>
+                    <p class="gallery-meta">Debate • 90min • 2023</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&q=90" alt="Reportagem 7">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Notícias ao Minuto</h3>
+                    <p class="gallery-meta">Direto • 5min • 2023</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1533721160-9238c4e0e43e?w=800&q=90" alt="Reportagem 8">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Linha da Frente</h3>
+                    <p class="gallery-meta">Investigação • 60min • 2023</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1522152302542-71a8e5172aa1?w=800&q=90" alt="Reportagem 9">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Programa Cultural</h3>
+                    <p class="gallery-meta">Magazine • 40min • 2023</p>
+                </div>
+            </div>
+
+            <!-- TV 10 - Entrevista -->
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=90" alt="Entrevista Exclusiva">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Entrevista Exclusiva TVI</h3>
+                    <p class="gallery-meta">Talk Show • 25min • 2024</p>
+                </div>
+            </div>
+
+            <!-- TV 11 - Desporto -->
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=90" alt="Desporto TV">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Programa Desportivo</h3>
+                    <p class="gallery-meta">Desporto • 15min • 2024</p>
+                </div>
+            </div>
+
+            <!-- TV 12 - Natureza -->
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=90" alt="Documentário Natureza">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Portugal Selvagem</h3>
+                    <p class="gallery-meta">Documentário • 52min • 2024</p>
+                </div>
+            </div>
+
+            <!-- TV 13 - Gastronomia -->
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=90" alt="Programa Gastronomia">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">Sabores de Portugal</h3>
+                    <p class="gallery-meta">Gastronomia • 30min • 2024</p>
+                </div>
+            </div>
+
+            <!-- TV 14 - História -->
+            <div class="gallery-item">
+                <div class="gallery-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?w=800&q=90" alt="Documentário História">
+                    <div class="gallery-overlay">
+                        <div class="gallery-play">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                                <polygon points="24,18 24,42 42,30" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3 class="gallery-title">História de Portugal</h3>
+                    <p class="gallery-meta">Série Documental • 48min • 2023</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="section-intro centered">
+            <span class="section-number">02</span>
+            <h2 class="section-title">Serviços de Televisão</h2>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect>
+                        <polyline points="17 2 12 7 7 2"></polyline>
+                    </svg>
+                </div>
+                <h3 class="service-title">Reportagens</h3>
+                <p class="service-desc">Reportagens jornalísticas com qualidade broadcast para noticiários e programas informativos</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M23 7l-7 5 7 5V7z"></path>
+                        <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                    </svg>
+                </div>
+                <h3 class="service-title">Documentários</h3>
+                <p class="service-desc">Produção completa de documentários com narrativa envolvente e captação cinematográfica</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                </div>
+                <h3 class="service-title">Diretos</h3>
+                <p class="service-desc">Cobertura de eventos em direto com equipamento profissional e transmissão ao vivo</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                </div>
+                <h3 class="service-title">Entrevistas</h3>
+                <p class="service-desc">Entrevistas profissionais com iluminação e som de estúdio para programas de TV</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                </div>
+                <h3 class="service-title">Programas</h3>
+                <p class="service-desc">Produção e realização de programas televisivos com formato personalizado</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                    </svg>
+                </div>
+                <h3 class="service-title">Pós-Produção</h3>
+                <p class="service-desc">Edição, colorização e finalização com os mais altos padrões de qualidade broadcast</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section class="clients-section">
+        <div class="section-intro centered">
+            <span class="section-number">03</span>
+            <h2 class="section-title">Canais Parceiros</h2>
+            <p class="section-desc">Colaborações com os principais canais de televisão portugueses</p>
+        </div>
+
+        <div class="clients-logos">
+            <div class="client-item">RTP</div>
+            <div class="client-item">SIC</div>
+            <div class="client-item">TVI</div>
+            <div class="client-item">CMTV</div>
+            <div class="client-item">SIC Notícias</div>
+            <div class="client-item">CNN Portugal</div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">Procura Conteúdo para TV?</h2>
+            <p class="cta-text">Vamos produzir algo memorável para o seu canal</p>
+            <a href="contacto.html" class="cta-button">
+                <span>Iniciar Projeto</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">JPL</div>
+                <p class="footer-tagline">Transformando visões em realidade visual</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Portfolio</h4>
+                    <ul>
+                        <li><a href="publicidade.html">Publicidade</a></li>
+                        <li><a href="televisao.html">Televisão</a></li>
+                        <li><a href="eventos.html">Eventos</a></li>
+                        <li><a href="medico.html">Médico</a></li>
+                        <li><a href="fotografia.html">Fotografia</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:joao@piresdelima.pt">joao@piresdelima.pt</a></li>
+                        <li><a href="tel:+351912345678\">+351 912 345 678</a></li>
+                        <li>Lisboa, Portugal</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <ul class="social-links">
+                        <li><a href="#" target="_blank">Instagram</a></li>
+                        <li><a href="#" target="_blank">Vimeo</a></li>
+                        <li><a href="#" target="_blank">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 João Pires de Lima. Todos os direitos reservados.</p>
+            <div class="footer-legal">
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        
+        <div class="lightbox-content">
+            <video class="lightbox-video" controls>
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+            </video>
+            <div class="lightbox-info">
+                <h3 class="lightbox-title">Título do Vídeo</h3>
+                <p class="lightbox-description">Descrição do projeto</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="premium-script.js"></script>
+</body>
+</html>

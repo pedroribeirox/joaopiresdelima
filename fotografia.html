@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotografia | João Pires de Lima</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="premium-styles.css">
+</head>
+<body class="page-fotografia">
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Navigation -->
+    <nav class="main-nav dark">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-initials">JPL</span>
+                <span class="logo-full">João Pires de Lima</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="publicidade.html">Publicidade</a></li>
+                <li><a href="televisao.html">Televisão</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="medico.html">Médico</a></li>
+                <li><a href="fotografia.html" class="active">Fotografia</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contacto.html" class="nav-contact">Contacto</a></li>
+            </ul>
+
+            <button class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <span class="page-category">Portfolio</span>
+            <h1 class="page-title">Fotografia</h1>
+            <p class="page-subtitle">Capturando momentos, criando arte visual que transcende o tempo</p>
+        </div>
+        <div class="page-header-stats">
+            <div class="stat"><span class="stat-num">300+</span> Sessões</div>
+            <div class="stat"><span class="stat-num">15K+</span> Imagens</div>
+            <div class="stat"><span class="stat-num">150+</span> Clientes</div>
+        </div>
+    </section>
+
+    <!-- Filter -->
+    <section class="gallery-filter">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="produto">Produto</button>
+            <button class="filter-btn" data-filter="editorial">Editorial</button>
+            <button class="filter-btn" data-filter="eventos">Eventos</button>
+            <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="photo-gallery">
+        <div class="photo-grid">
+            <!-- Photo 1 - Large -->
+            <div class="photo-item large" data-category="produto">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200&q=90" alt="Luxury Watch">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Luxury Timepiece</h3>
+                        <p>Product Photography</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 2 -->
+            <div class="photo-item" data-category="editorial">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&q=90" alt="Fashion Editorial">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Fashion Forward</h3>
+                        <p>Editorial</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 3 -->
+            <div class="photo-item" data-category="produto">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800&q=90" alt="Tech Product">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Modern Technology</h3>
+                        <p>Product</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 4 - Wide -->
+            <div class="photo-item wide" data-category="eventos">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1400&q=90" alt="Corporate Event">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Corporate Gathering</h3>
+                        <p>Event Photography</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 5 - Tall -->
+            <div class="photo-item tall" data-category="editorial">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=90" alt="Fashion Portrait">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Elegance</h3>
+                        <p>Fashion</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 6 -->
+            <div class="photo-item" data-category="produto">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=800&q=90" alt="Food Photography">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Culinary Art</h3>
+                        <p>Food & Beverage</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 7 -->
+            <div class="photo-item" data-category="lifestyle">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800&q=90" alt="Lifestyle Portrait">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Urban Lifestyle</h3>
+                        <p>Portrait</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 8 - Wide -->
+            <div class="photo-item wide" data-category="editorial">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1400&q=90" alt="Fashion Collection">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Collection Showcase</h3>
+                        <p>Fashion Editorial</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 9 -->
+            <div class="photo-item" data-category="produto">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?w=800&q=90" alt="Premium Product">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Premium Design</h3>
+                        <p>Product</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 10 -->
+            <div class="photo-item" data-category="eventos">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800&q=90" alt="Wedding">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Romantic Moments</h3>
+                        <p>Wedding</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 11 -->
+            <div class="photo-item" data-category="lifestyle">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=90" alt="Lifestyle">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Natural Beauty</h3>
+                        <p>Lifestyle</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 12 - Large -->
+            <div class="photo-item large" data-category="editorial">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=1200&q=90" alt="Editorial Portrait">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Bold & Beautiful</h3>
+                        <p>Editorial Portrait</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 13 - Luxury Watch -->
+            <div class="photo-item" data-category="produto">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=90" alt="Luxury Watch">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Timeless Elegance</h3>
+                        <p>Product Photography</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 14 - Perfume -->
+            <div class="photo-item tall" data-category="produto">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=800&q=90" alt="Perfume Bottle">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Essence of Luxury</h3>
+                        <p>Fragrance Photography</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 15 - Fashion Editorial -->
+            <div class="photo-item large" data-category="editorial">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1200&q=90" alt="Fashion Model">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>High Fashion Editorial</h3>
+                        <p>Vogue Style</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 16 - Fine Dining -->
+            <div class="photo-item" data-category="produto">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=90" alt="Fine Dining">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Culinary Art</h3>
+                        <p>Food Photography</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 17 - Corporate Portrait -->
+            <div class="photo-item" data-category="corporate">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=90" alt="Corporate Executive">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Executive Portrait</h3>
+                        <p>Corporate Photography</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 18 - Architecture -->
+            <div class="photo-item wide" data-category="lifestyle">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=90" alt="Modern Architecture">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Urban Geometry</h3>
+                        <p>Architectural Photography</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+
+            <!-- Photo 19 - Wine -->
+            <div class="photo-item" data-category="produto">
+                <div class="photo-image">
+                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=90" alt="Wine Bottle">
+                </div>
+                <div class="photo-overlay">
+                    <div class="photo-info">
+                        <h3>Premium Wine Collection</h3>
+                        <p>Beverage Photography</p>
+                    </div>
+                    <button class="photo-expand">+</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Lightbox -->
+    <div class="image-lightbox" id="imageLightbox">
+        <button class="lightbox-close">&times;</button>
+        <button class="lightbox-prev">&#8249;</button>
+        <button class="lightbox-next">&#8250;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" class="lightbox-image">
+            <div class="lightbox-info">
+                <h3 class="lightbox-title"></h3>
+                <p class="lightbox-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">JPL</div>
+                <p class="footer-tagline">Transformando visões em realidade visual</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Portfolio</h4>
+                    <ul>
+                        <li><a href="publicidade.html">Publicidade</a></li>
+                        <li><a href="televisao.html">Televisão</a></li>
+                        <li><a href="eventos.html">Eventos</a></li>
+                        <li><a href="medico.html">Médico</a></li>
+                        <li><a href="fotografia.html">Fotografia</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:joao@piresdelima.pt">joao@piresdelima.pt</a></li>
+                        <li><a href="tel:+351912345678">+351 912 345 678</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 João Pires de Lima. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="premium-script.js"></script>
+</body>
+</html>

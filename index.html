@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="João Pires de Lima - Portfolio de Videografia e Fotografia Premium">
+    <title>João Pires de Lima | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="premium-styles.css">
+</head>
+<body>
+    <!-- Cursor Personalizado -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!--Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">JPL</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-initials">JPL</span>
+                <span class="logo-full">João Pires de Lima</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="publicidade.html">Publicidade</a></li>
+                <li><a href="televisao.html">Televisão</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="medico.html">Médico</a></li>
+                <li><a href="fotografia.html">Fotografia</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contacto.html" class="nav-contact">Contacto</a></li>
+            </ul>
+
+            <button class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-full">
+        <div class="hero-video-container">
+            <iframe 
+                id="heroVimeoPlayer"
+                class="hero-video"
+                src="https://player.vimeo.com/video/1149358527?background=1&autoplay=1&loop=1&byline=0&title=0&muted=1&autopause=0"
+                frameborder="0"
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+            <div class="hero-overlay"></div>
+            
+            <!-- Expand Video Button -->
+            <button class="hero-expand-btn" id="expandVideoBtn" title="Ver vídeo completo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
+                </svg>
+                <span>Ver Completo</span>
+            </button>
+        </div>
+        
+        <div class="hero-content-center">
+            <div class="hero-text-reveal">
+                <span class="hero-subtitle">Portfolio</span>
+                <h1 class="hero-main-title">
+                    <span class="title-line">Visual</span>
+                    <span class="title-line">Storytelling</span>
+                </h1>
+                <p class="hero-description">Videografia & Fotografia de Excelência</p>
+            </div>
+        </div>
+
+        <div class="scroll-down">
+            <span class="scroll-text">Explorar</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Portfolio Categories Grid -->
+    <section class="portfolio-categories">
+        <div class="section-intro">
+            <span class="section-number">01</span>
+            <h2 class="section-title">Áreas de Especialização</h2>
+            <p class="section-desc">Cada projeto é uma história visual única, contada com precisão técnica e sensibilidade artística.</p>
+        </div>
+
+        <div class="categories-grid">
+            <a href="publicidade.html" class="category-card" data-category="publicidade">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1664277497091-d4919922b55c?w=1200&q=90" alt="Publicidade">
+                    <div class="category-overlay"></div>
+                </div>
+                <div class="category-content">
+                    <span class="category-number">01</span>
+                    <h3 class="category-title">Publicidade</h3>
+                    <p class="category-subtitle">Campanhas que elevam marcas</p>
+                    <div class="category-stats">
+                        <span>150+ Projetos</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="televisao.html" class="category-card" data-category="televisao">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=1200&q=90" alt="Televisão">
+                    <div class="category-overlay"></div>
+                </div>
+                <div class="category-content">
+                    <span class="category-number">02</span>
+                    <h3 class="category-title">Televisão</h3>
+                    <p class="category-subtitle">Conteúdo para TV</p>
+                    <div class="category-stats">
+                        <span>100+ Episódios</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="eventos.html" class="category-card" data-category="eventos">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=90" alt="Eventos">
+                    <div class="category-overlay"></div>
+                </div>
+                <div class="category-content">
+                    <span class="category-number">03</span>
+                    <h3 class="category-title">Eventos</h3>
+                    <p class="category-subtitle">Momentos cinematográficos</p>
+                    <div class="category-stats">
+                        <span>200+ Eventos</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="medico.html" class="category-card" data-category="medico">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1643216503879-b2c604ce6cf2?w=1200&q=90" alt="Médico">
+                    <div class="category-overlay"></div>
+                </div>
+                <div class="category-content">
+                    <span class="category-number">04</span>
+                    <h3 class="category-title">Vídeo Médico</h3>
+                    <p class="category-subtitle">Precisão clínica</p>
+                    <div class="category-stats">
+                        <span>80+ Procedimentos</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="fotografia.html" class="category-card" data-category="fotografia">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=1200&q=90" alt="Fotografia">
+                    <div class="category-overlay"></div>
+                </div>
+                <div class="category-content">
+                    <span class="category-number">05</span>
+                    <h3 class="category-title">Fotografia</h3>
+                    <p class="category-subtitle">Imagens inesquecíveis</p>
+                    <div class="category-stats">
+                        <span>300+ Sessões</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="featured-projects">
+        <div class="section-intro centered">
+            <span class="section-number">02</span>
+            <h2 class="section-title">Projetos em Destaque</h2>
+        </div>
+
+        <div class="featured-grid">
+            <div class="featured-item large">
+                <div class="featured-image">
+                    <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1400&q=90" alt="Projeto 1">
+                    <div class="featured-play">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <circle cx="30" cy="30" r="29" stroke="white" stroke-width="1" fill="none"/>
+                            <polygon points="24,18 24,42 42,30" fill="white"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="featured-info">
+                    <span class="featured-category">Publicidade</span>
+                    <h3 class="featured-title">Campanha Luxury Brand 2024</h3>
+                    <p class="featured-desc">Spot publicitário premium para marca internacional de joalharia</p>
+                </div>
+            </div>
+
+            <div class="featured-item">
+                <div class="featured-image">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&q=90" alt="Projeto 2">
+                    <div class="featured-play">
+                        <svg width="50" height="50" viewBox="0 0 50 50">
+                            <circle cx="25" cy="25" r="24" stroke="white" stroke-width="1" fill="none"/>
+                            <polygon points="20,15 20,35 35,25" fill="white"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="featured-info">
+                    <span class="featured-category">Eventos</span>
+                    <h3 class="featured-title">Tech Summit Lisboa</h3>
+                </div>
+            </div>
+
+            <div class="featured-item">
+                <div class="featured-image">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=90" alt="Projeto 3">
+                </div>
+                <div class="featured-info">
+                    <span class="featured-category">Médico</span>
+                    <h3 class="featured-title">Implantologia Avançada</h3>
+                </div>
+            </div>
+
+            <div class="featured-item">
+                <div class="featured-image">
+                    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=800&q=90" alt="Projeto 4">
+                </div>
+                <div class="featured-info">
+                    <span class="featured-category">Fotografia</span>
+                    <h3 class="featured-title">Editorial Fashion</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number" data-count="15">0</div>
+                <div class="stat-label">Anos de Experiência</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="730">0</div>
+                <div class="stat-label">Projetos Concluídos</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="250">0</div>
+                <div class="stat-label">Clientes Satisfeitos</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="50">0</div>
+                <div class="stat-label">Prémios & Reconhecimentos</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">Tem um Projeto em Mente?</h2>
+            <p class="cta-text">Vamos criar algo extraordinário juntos</p>
+            <a href="contacto.html" class="cta-button">
+                <span>Iniciar Conversa</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">JPL</div>
+                <p class="footer-tagline">Transformando visões em realidade visual</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Portfolio</h4>
+                    <ul>
+                        <li><a href="publicidade.html">Publicidade</a></li>
+                        <li><a href="televisao.html">Televisão</a></li>
+                        <li><a href="eventos.html">Eventos</a></li>
+                        <li><a href="medico.html">Médico</a></li>
+                        <li><a href="fotografia.html">Fotografia</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:joao@piresdelima.pt">joao@piresdelima.pt</a></li>
+                        <li><a href="tel:+351912345678">+351 912 345 678</a></li>
+                        <li>Lisboa, Portugal</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <ul class="social-links">
+                        <li><a href="#" target="_blank">Instagram</a></li>
+                        <li><a href="#" target="_blank">Vimeo</a></li>
+                        <li><a href="#" target="_blank">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 João Pires de Lima. Todos os direitos reservados.</p>
+            <div class="footer-legal">
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Lightbox Modal -->
+    <div class="video-lightbox" id="videoLightbox">
+        <button class="lightbox-close" id="closeLightbox">&times;</button>
+        <div class="lightbox-content">
+            <div class="lightbox-video-wrapper">
+                <iframe 
+                    id="lightboxVimeoPlayer"
+                    src=""
+                    frameborder="0"
+                    allow="autoplay; fullscreen; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="lightbox-info">
+                <h3>Showreel 2024</h3>
+                <p>Portfolio de videografia profissional</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="premium-script.js"></script>
+</body>
+</html>
